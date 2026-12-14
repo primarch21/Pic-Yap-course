@@ -16,3 +16,9 @@
 | --- | :---: |
 | РК № 1 | [Репозиторий](https://github.com/primarch21/RK-1.git) |
 | РК № 2 | — |
+
+## Домашнее задание
+
+| ДЗ |
+| --- |
+| [Анализ времени отклика на JavaScript](https://github.com/primarch21/Pic-Yap-DZ) |
